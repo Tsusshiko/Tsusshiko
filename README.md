@@ -28,5 +28,5 @@
 
 ### Contacts
 
-* **Email:**
-* **LinkedIn:**
+* **Email: bruno.mi.fer.araujo@gmail.com**
+* **LinkedIn: linkedin.com/in/bruno-araujo-czpt **
