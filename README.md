@@ -29,4 +29,4 @@
 ### Contacts
 
 * **Email: bruno.mi.fer.araujo@gmail.com**
-* **LinkedIn: linkedin.com/in/bruno-araujo-czpt **
+* **LinkedIn: linkedin.com/in/bruno-araujo-czpt**
